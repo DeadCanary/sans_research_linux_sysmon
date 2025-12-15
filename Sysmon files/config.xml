@@ -1,0 +1,23 @@
+<Sysmon schemaversion="4.81">
+  <EventFiltering>
+
+    <!-- Process creation (Event ID 1) -->
+    <ProcessCreate onmatch="exclude" />
+
+    <!-- Network connection detected (Event ID 3) -->
+    <NetworkConnect onmatch="exclude" />
+
+    <!-- Process termination (Event ID 5) -->
+    <ProcessTerminate onmatch="exclude" />
+
+    <!-- Raw access read (Event ID 9) -->
+    <RawAccessRead onmatch="exclude" />
+    
+    <!-- File created (Event ID 11) -->
+    <FileCreate onmatch="exclude" />
+
+    <!-- File deleted (Event ID 23) -->
+    <FileDelete onmatch="exclude" />
+
+  </EventFiltering>
+</Sysmon>
